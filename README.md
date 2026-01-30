@@ -20,5 +20,9 @@ Can't find a playlist that fits the mood? Take a picture of what you are up to a
 
 ## Preview
 <img width="1589" height="1000" alt="image" src="https://github.com/user-attachments/assets/c59796b2-cbb4-4921-9240-dc9fc86a5018" />
+<img width="1589" height="1000" alt="image" src="https://github.com/user-attachments/assets/79f7c5d9-dc31-4080-a01f-8c9f79495fa4" />
+<img width="1566" height="989" alt="image" src="https://github.com/user-attachments/assets/7613724a-8fde-4ee9-8a93-cb3de5059eda" />
+
+
 
 
