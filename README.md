@@ -19,6 +19,6 @@ Can't find a playlist that fits the mood? Take a picture of what you are up to a
 - **Spotify Web API:** Built API endpoints to the Spotify Web API, enabling users to retrieve songs, modify, and save playlists.
 
 ## Preview
-![SonicMusic-1](https://github.com/user-attachments/assets/44d4d725-fc74-42c2-8570-882064899e2f)
-![SonicMusic-2](https://github.com/user-attachments/assets/11da060d-e08d-484a-b2c6-37a4b90063cc)
-![SonicMusic-3](https://github.com/user-attachments/assets/e1b20901-65ff-4ca2-934b-70a349a93cd4)
+<img width="1589" height="1000" alt="image" src="https://github.com/user-attachments/assets/c59796b2-cbb4-4921-9240-dc9fc86a5018" />
+
+
