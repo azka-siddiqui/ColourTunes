@@ -43,7 +43,7 @@ import controller.MainController;
  */
 
 // This class initializes the program
-public class SonicApplication {
+public class ColourTunesApplication {
 	// Main method
 	public static void main(String[] args) {
 		// Initializes main controller
