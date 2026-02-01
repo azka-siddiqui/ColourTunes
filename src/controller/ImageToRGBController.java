@@ -199,4 +199,4 @@ public class ImageToRGBController {
         // Find overall distance
         return Math.sqrt(Math.pow(redDistance, 2) + Math.pow(greenDistance, 2) + Math.pow(blueDistance, 2));
 	 }
-}O
+}
